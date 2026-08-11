@@ -14,13 +14,6 @@ I’m also a digital artist🎨🖌️ and autistic🌈🧩
             src="https://custom-icon-badges.demolab.com/github/stars/AnaShyell?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=stars"
         />
     </a>
-    <a href="https://github.com/AnaShyell?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Follow me on GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/AnaShyell?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=followers&logoColor=white"
-        />
-    </a>
     <a href="">
         <img 
             alt="Seguidores" 
